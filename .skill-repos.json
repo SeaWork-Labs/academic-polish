@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "学术论文正文写作、结构设计与语言润色总入口。完整起草、续写、扩写、补写或实质性修订各学科的中英文论文正文时，进入paper-write-zh或paper-write-en；只做提纲、结构诊断或重排方案时，进入paper-shape结构模式；只做忠实润色或不新增研究内容的中译英时，进入paper-shape润色模式。研究评价转/SeaWork-academic-evaluator；独立系统性文献调研转/SeaWork-literature-research。"
+}
